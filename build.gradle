@@ -1,0 +1,81 @@
+plugins {
+    id 'java'
+    id 'dev.peak885.gradle.wool' version wool_version
+}
+
+group = mod_group
+version = mod_version
+archivesBaseName = mod_id
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_1_8
+    targetCompatibility = JavaVersion.VERSION_1_8
+}
+
+mixin {
+    add sourceSets.main, "examplemod.refmap.json"
+}
+
+repositories {
+    mavenCentral()
+    maven { url "https://repo.legacyfabric.net/legacyfabric/" }
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = "Modrinth"
+                url = "https://api.modrinth.com/maven"
+            }
+        }
+        filter {
+            includeGroup "maven.modrinth"
+        }
+    }
+}
+
+wool {
+    minecraftVersion = minecraft_version
+    fabricVersion = fabric_version
+
+    accessWidener.set(file("src/main/resources/examplemod.accesswidener"))
+
+    mappings {
+        channel = mapping_channel
+        version = mapping_version
+    }
+
+    runs {
+        client {
+        }
+    }
+}
+
+dependencies {
+    modImplementation "maven.modrinth:XzTYkVLx:r7PigOJk"
+    modImplementation("net.legacyfabric.legacy-fabric-api:legacy-fabric-api:1.13.5+1.8.9") {
+        exclude group: "net.legacyfabric.legacy-fabric-api", module: "legacy-fabric-block-api-v1"
+        exclude group: "net.legacyfabric.legacy-fabric-api", module: "legacy-fabric-item-api-v1"
+    }
+}
+
+processResources {
+    def expandProps = [
+            version          : version,
+            mod_id           : mod_id,
+            mod_name         : mod_name,
+            mod_description  : mod_description,
+            mod_authors      : mod_authors,
+            mod_group        : mod_group,
+            minecraft_version: minecraft_version,
+            fabric_version   : fabric_version
+    ]
+
+    inputs.properties(expandProps)
+
+    filesMatching('fabric.mod.json') {
+        expand(expandProps)
+    }
+}
+
+test {
+    useJUnitPlatform()
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
+  "authors": [
+    "${mod_authors}"
+  ],
+  "environment": "*",
+  "accessWidener": "examplemod.accesswidener",
+  "entrypoints": {
+    "main": [
+      "${mod_group}.ExampleMod"
+    ]
+  },
+  "mixins": [
+    "${mod_id}.mixins.json"
+  ],
+
+
+  "depends": {
+    "fabricloader": ">=${fabric_version}",
+    "minecraft": "${minecraft_version}"
+  }
+}

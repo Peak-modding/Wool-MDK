@@ -1,0 +1,19 @@
+[13:22:11] [Client thread/ERROR]: Can't find the resource index file: C:\projects\WoolMDK\assets\indexes\1.8.9.json
+[13:22:11] [Client thread/INFO]: Setting user: Player
+[13:22:11] [Client thread/INFO]: (Session ID is token:0:00000000-0000-0000-0000-000000000000)
+[13:22:12] [Client thread/INFO]: LWJGL Version: 2.9.4
+[13:22:12] [Client thread/INFO]: Reloading ResourceManager: Default
+[13:22:12] [Sound Library Loader/INFO]: Starting up SoundSystem...
+[13:22:13] [Thread-5/INFO]: Initializing LWJGL OpenAL
+[13:22:13] [Thread-5/INFO]: (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
+[13:22:13] [Thread-5/INFO]: OpenAL initialized.
+[13:22:13] [Sound Library Loader/INFO]: Sound engine started
+[13:22:17] [Client thread/INFO]: Created: 512x512 textures-atlas
+[13:22:24] [Client thread/WARN]: Unable to play unknown soundEvent: minecraft:music.menu
+[13:22:33] [Client thread/WARN]: Unable to play unknown soundEvent: minecraft:music.menu
+[13:22:46] [Client thread/WARN]: Unable to play unknown soundEvent: minecraft:music.menu
+[13:23:08] [Client thread/WARN]: Unable to play unknown soundEvent: minecraft:music.menu
+[13:23:29] [Client thread/WARN]: Unable to play unknown soundEvent: minecraft:gui.button.press
+[13:23:29] [Client thread/INFO]: Stopping!
+[13:23:29] [Client thread/INFO]: SoundSystem shutting down...
+[13:23:29] [Client thread/WARN]: Author: Paul Lamb, www.paulscode.com
