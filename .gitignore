@@ -41,3 +41,11 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+run/
+saves/
+resourcepacks/
+META-INF/
+mappings/
+logs/
+extras/
